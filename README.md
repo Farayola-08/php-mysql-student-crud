@@ -79,7 +79,7 @@ To run this project locally:
 
 1. Install XAMPP.
 2. Start Apache and MySQL from the XAMPP Control Panel.
-3. Copy the project folder into the `htdocs` directory.
+3. Copy the project folder into the 'htdocs' directory.
 4. Open phpMyAdmin.
 5. Create a database named: 'intern_crud_db'
 6. Import the provided '.sql` file into the database.
@@ -98,15 +98,6 @@ Through this project, I strengthened my understanding of:
 - Implementing full CRUD functionality
 - Structuring a web application
 - Working with a local development server (XAMPP)
-
-
-## Possible Improvements
-
-- Implement prepared statements for improved security
-- Add search and filtering functionality
-- Add pagination
-- Improve UI using Bootstrap
-- Add authentication (Login system)
 
 ## Author
 
